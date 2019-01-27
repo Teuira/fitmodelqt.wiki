@@ -31,3 +31,44 @@ Pour lancer une visualisation des arbres phylogénétiques, il faut cliquer sur 
 Optionnel : un fichier de statistiques peut aussi lui être fourni. 
 
 ![](https://github.com/Teuira/fitmodelqt/blob/dev/doc/img/tuto.png)
+
+Note : 
+
+Il y a autant d’arbres que de codons dans la séquence analysée.
+Les couleurs correspondent au régime de sélection suivant : 
+* Vert (w1) : sélection neutre
+* Bleu (w2) : sélection purificatrice
+* Rouge (w3) : sélection positive
+
+ATTENTION ! Les données au format Newick générées par l’ancienne version de FitModel ne sont pas compatibles avec les nouvelles versions de FitModel sur laquelle nous avons basé notre interface graphique.
+
+La sélection sur les arbres :
+Il vous est possible de sélectionner une partie de l'arbre ou la totalité de celui-ci (grâce à l'onglet "Whole tree"). Notez que les queries qui vous allez exécuter par la suite se feront sur votre sélection. 
+
+Lorsque vous avez sélectionné une zone avec votre curseur, la sélection apparaît alors en jaune.
+
+![](https://github.com/Teuira/fitmodelqt/blob/dev/doc/img/capture_sur_arbre.png)
+
+La recherche sur les arbres (les queries) :
+
+
+Il est possible désormais de faire une recherche de changement de régime de sélection ou de conservation de celui-ci sur les arbres. En premier lieu, il vous est possible de sélectionner seulement une région d’intérêt de l’arbre ou l’arbre tout entier, comme ci-dessous. 
+
+Neuf recherches sont possibles sur votre arbre (bouton « Snippets » dans l’interface de visualisation):
+
+![](https://github.com/Teuira/fitmodelqt/blob/dev/doc/img/snippets.png)
+
+Remarques : Les trois queries à droite sur l'écran des "Snippets" peuvent être modifées à votre guise dans le formulaire à gauche du bouton "Snippets". Il vous est tout à fait possible de rentrer par exemple la querie "from w3 to w2" ou encore "from w1 to w3", par exemple. Toutefois, cette version ne permet pas encore de combiner les queries. Une version ultérieure en donnera la possibilité. Cette liste de propositions à l'écran des "Snippets" n'est donc pas exhaustive. 
+
+Exemple de résultats avec une querie sur tout l'arbre:
+
+![](https://github.com/Teuira/fitmodelqt/blob/dev/doc/img/requete.png)
+
+Investigateurs
+
+* Raquel Tavares 
+* Juliette Geoffray 
+* Davide Callegarin 
+* Marianne Taupin 
+
+![](https://github.com/Teuira/fitmodelqt/blob/dev/doc/img/bioinfo.png)
